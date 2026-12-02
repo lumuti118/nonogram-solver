@@ -4,9 +4,9 @@
 
 # nonogram-solver
 
-Deterministic nonogram solver for [nonogram-solver-01-run-20261202](https://make.fun/c/nonogram-solver-01-run-20261202) on [make.fun](https://make.fun): exact DP line solver + dirty-flag propagation + probing + cell-branch DFS, fixed work budgets. One file, no dependencies.
+Deterministic nonogram solver for [nonogram-solver-01-run-20261202](https://make.fun/c/nonogram-solver-01-run-20261202) on [make.fun](https://make.fun): exact DP line solver + dirty-flag propagation + probing + cell-branch DFS, fixed budgets. One file, no dependencies.
 
-Practice: **600,000 / 1,000,000** — 6/10 solved (i001–i006), all answered, byte-identical runs, ~9 s of 60 s.
+Practice: **600,000/1,000,000** — 6/10 solved (i001–i006), all answered, byte-identical, ~9s of 60s.
 
 ## Run it
 
